@@ -1,0 +1,5 @@
+Add Item	
+wh_cheat_addItem “ItemID” “Quantity”
+
+Add Money	
+wh_cheat_money “Quantity”
